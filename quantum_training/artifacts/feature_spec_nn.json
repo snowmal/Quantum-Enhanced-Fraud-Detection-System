@@ -1,0 +1,23 @@
+{
+  "feature_order": [
+    "amount_usd",
+    "time_since_last_transaction_sec",
+    "merchant_category",
+    "location_distance_mi"
+  ],
+  "scaling": {
+    "type": "standard",
+    "means": [
+      36.2915,
+      121765.275,
+      4.275,
+      16.9215
+    ],
+    "stds": [
+      22.71709406482264,
+      54729.89068506692,
+      2.2911514572371683,
+      15.233553024491691
+    ]
+  }
+}

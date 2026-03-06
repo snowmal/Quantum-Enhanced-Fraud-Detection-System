@@ -1,0 +1,51 @@
+transaction_id,true_label,f_hat,p_fraud,risk_score,base_label,pred_code,reasons
+1.0,1,0.4336507862556595,0.0,0,Fraud unlikely,0,location distance not strongly suspicious+moderate transaction amount
+2.0,0,0.4116023344930116,0.8265867791761086,83,Fraud likely,1,location distance deviates from usual locations+transaction amount is unusual
+3.0,1,0.42208236623130735,0.08857295280561789,9,Fraud unlikely,0,moderate transaction amount+location distance not strongly suspicious
+4.0,0,0.40818128725583547,1.0,100,Fraud likely,1,time since last transaction deviates from typical behavior+location distance deviates from usual locations
+5.0,1,0.4082255552393623,0.2991294259428881,30,Fraud unlikely,0,moderate transaction amount+location distance not strongly suspicious
+6.0,0,0.4206837378869466,0.4589386241604116,46,Fraud unlikely,0,location distance not strongly suspicious+normal spacing between transactions
+7.0,1,0.39490136880766497,0.992470326547614,99,Fraud likely,1,higher-risk merchant category+transaction amount is unusual
+8.0,0,0.4051905338360306,1.0,100,Fraud likely,1,location distance deviates from usual locations+transaction amount is unusual
+9.0,1,0.42654178550149213,0.1595247445011505,16,Fraud unlikely,0,location distance not strongly suspicious+moderate transaction amount
+10.0,0,0.3907401034798211,0.0,0,Fraud unlikely,0,location distance not strongly suspicious+merchant category consistent with past behavior
+11.0,0,0.39160516451397465,0.4353944760469482,44,Fraud unlikely,0,moderate transaction amount+normal spacing between transactions
+12.0,1,0.398678478445337,0.2038527918618288,20,Fraud unlikely,0,location distance not strongly suspicious+moderate transaction amount
+13.0,0,0.3959025891634991,0.5555248573962477,56,Fraud likely,1,transaction amount is unusual+location distance deviates from usual locations
+14.0,0,0.42782090671318584,0.5599376892908797,56,Fraud likely,1,transaction amount is unusual+time since last transaction deviates from typical behavior
+15.0,1,0.40516801107194184,0.8382427342654047,84,Fraud likely,1,higher-risk merchant category+time since last transaction deviates from typical behavior
+16.0,0,0.4176393851597205,0.17286847172654962,17,Fraud unlikely,0,location distance not strongly suspicious+moderate transaction amount
+17.0,0,0.43571600272158006,0.030411520198811437,3,Fraud unlikely,0,merchant category consistent with past behavior+location distance not strongly suspicious
+18.0,1,0.4306443694939495,0.8992667597568306,90,Fraud likely,1,higher-risk merchant category+transaction amount is unusual
+19.0,1,0.4027717941661632,0.5607619804789015,56,Fraud likely,1,higher-risk merchant category+location distance deviates from usual locations
+20.0,0,0.3878008802291029,0.8837952471229915,88,Fraud likely,1,transaction amount is unusual+time since last transaction deviates from typical behavior
+21.0,0,0.39895819448411046,0.5170362996794033,52,Fraud possible,-,location distance deviates from usual locations+merchant category is anomalous for this pattern
+22.0,0,0.4116956331013937,0.5497606449727873,55,Fraud likely,1,higher-risk merchant category+location distance deviates from usual locations
+23.0,1,0.3999960109185045,0.9986673960107053,100,Fraud likely,1,higher-risk merchant category+transaction amount is unusual
+24.0,0,0.4131001697308086,0.2985957077747501,30,Fraud unlikely,0,merchant category consistent with past behavior+location distance not strongly suspicious
+25.0,1,0.42624984653827835,0.22736057793354092,23,Fraud unlikely,0,location distance not strongly suspicious+moderate transaction amount
+26.0,0,0.41529053726635107,0.0,0,Fraud unlikely,0,location distance not strongly suspicious+merchant category consistent with past behavior
+27.0,1,0.3890197071825262,0.8128834300452834,81,Fraud likely,1,higher-risk merchant category+time since last transaction deviates from typical behavior
+28.0,1,0.3970306018652388,1.0,100,Fraud likely,1,higher-risk merchant category+transaction amount is unusual
+29.0,0,0.398127230906016,0.22897210915395605,23,Fraud unlikely,0,merchant category consistent with past behavior+moderate transaction amount
+30.0,1,0.41942656510177356,0.6043106712673528,60,Fraud likely,1,unusual location distance+time since last transaction deviates from typical behavior
+31.0,0,0.41875958795391016,0.0,0,Fraud unlikely,0,merchant category consistent with past behavior+location distance not strongly suspicious
+32.0,0,0.40626831780362815,0.0,0,Fraud unlikely,0,merchant category consistent with past behavior+location distance not strongly suspicious
+33.0,1,0.38289812935579204,0.7621604816832823,76,Fraud likely,1,higher-risk merchant category+time since last transaction deviates from typical behavior
+34.0,1,0.4091359344322443,0.7408975075322097,74,Fraud likely,1,higher-risk merchant category+transaction amount is unusual
+35.0,1,0.41077838691510943,0.9821753764849908,98,Fraud likely,1,higher-risk merchant category+transaction amount is unusual
+36.0,0,0.41458082411035263,0.1983615775962821,20,Fraud unlikely,0,merchant category consistent with past behavior+moderate transaction amount
+37.0,0,0.41032198055318386,0.6249716634568588,62,Fraud likely,1,transaction amount is unusual+time since last transaction deviates from typical behavior
+38.0,0,0.3943134691034596,0.712967667911626,71,Fraud likely,1,location distance deviates from usual locations+transaction amount is unusual
+39.0,1,0.41214662224509097,0.8405495695349228,84,Fraud likely,1,higher-risk merchant category+time since last transaction deviates from typical behavior
+40.0,0,0.4132820163565825,0.03600003177851596,4,Fraud unlikely,0,merchant category consistent with past behavior+moderate transaction amount
+41.0,0,0.37487933089410963,0.6039397603614035,60,Fraud likely,1,transaction amount is unusual+time since last transaction deviates from typical behavior
+42.0,1,0.40575376428052995,0.888473651751652,89,Fraud likely,1,location distance deviates from usual locations+time since last transaction deviates from typical behavior
+43.0,0,0.4173855043521551,0.45807357253022063,46,Fraud unlikely,0,merchant category consistent with past behavior+normal spacing between transactions
+44.0,1,0.4039329416260921,0.762620764340618,76,Fraud likely,1,higher-risk merchant category+time since last transaction deviates from typical behavior
+45.0,1,0.41016456202205376,0.6590186603121218,66,Fraud likely,1,higher-risk merchant category+location distance deviates from usual locations
+46.0,0,0.4197525637563791,0.04434079007928837,4,Fraud unlikely,0,location distance not strongly suspicious+moderate transaction amount
+47.0,1,0.3966147127403083,0.9800229399038352,98,Fraud likely,1,higher-risk merchant category+transaction amount is unusual
+48.0,0,0.40060724565890726,0.4180018601019369,42,Fraud unlikely,0,merchant category consistent with past behavior+normal spacing between transactions
+49.0,1,0.3939075176272924,0.03035704193637634,3,Fraud unlikely,0,moderate transaction amount+merchant category consistent with past behavior
+50.0,0,0.42313511154242617,0.2818687752055927,28,Fraud unlikely,0,location distance not strongly suspicious+merchant category consistent with past behavior
